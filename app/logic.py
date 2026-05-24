@@ -4,3 +4,6 @@ class Task:
         self.description = description
         self.priority = priority  # "low", "medium", "high"
         self.done = False
+
+    def complete():
+        self.done = True
